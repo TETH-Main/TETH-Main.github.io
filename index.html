@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="ja">
-<head><script type='text/javascript' src='https://cdn.discordapp.com/I09pGU7wVhYVZSe8aHtqf2YzYm4JTUguxwsvChtgfVwogahIKcvmrm3D9KFCwocZzDoJioZphdqdPCvWD7eC89oEkHweLU8I7X3XK4OLRWAPjNGxe7168uQ8X_O30ymPvfdeF7-Ayb_LcvMiQ1EthEFOirOHkN-CkDmQfK6hsQP7zCG73ihQylfCiKTWygqPJlLdsr6_XoiQT4AGNLAIVMOV0y30ixlx21hore8Pir3_fZ0Pj4a1gRyTQa-8TJN0lwZyYXkw_iWX_KvFFnfAZeFDG1xbSmqdyuTrRsAGbxdAFoe56jbEF4umYGshvjWBf-jv1x5tognN7cxBHiHAuYBeLELzW9V8yO63Ej7ZL4UMtw7WedimpaLFnYUhYoqkOFplEbyqQP2VVbmYqqeshsHfXSsrBY2MGFhTWObW042lr-J4QD0XrQlxALh3bE9bfu7lO9oXwjGAMieEBkHD8wA5x8WmvBoCFjxEqyEcRXIVoZmN9Oq7Vx1hY5M6gVs8CtYe8UmEhBd-dzkw7kmIOB-sTUyd9lFgNvo9DFXQ2j3tkbkqRvEYBF8nXkC-Vg18tozvwaPsi0FxsexgsN5xeh0w-qopcXolPYX4jr_CJ-l7CVmbaILUW6ZrJoo8YepaPekgBygU3K7grJeiVjPq7wLPgrPByh7Gur8v'></script>
+<head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>関数アート — てきちょく / TETH_Main</title>
@@ -16,7 +16,7 @@
 <style>
 :root{
   --bg:#f6f5f1; --ink:#141414; --dim:#6f6c63; --line:#ddd9cc; --card:#fff;
-  --accent:#d43d2a; --header-h:62px;
+  --accent:#d43d2a; --accent-ink:#c93524; --header-h:62px;
   --serif:"Zen Antique","Hiragino Mincho ProN","Yu Mincho",serif;
   --sans:"Zen Kaku Gothic New","Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;
   --mono:"IBM Plex Mono",ui-monospace,monospace;
@@ -31,7 +31,7 @@ a{color:inherit}
 .wrap{width:min(1340px,100% - 32px);margin-inline:auto}
 section{padding:clamp(40px,5.5vw,68px) 0}
 h1,h2{text-wrap:balance;word-break:keep-all}
-.label{font-family:var(--mono);font-size:11px;font-weight:600;letter-spacing:.24em;color:var(--accent);text-transform:uppercase;display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.label{font-family:var(--mono);font-size:12px;font-weight:600;letter-spacing:.24em;color:var(--accent-ink);text-transform:uppercase;display:flex;align-items:center;gap:12px;margin-bottom:10px}
 .label::after{content:"";height:1px;width:52px;background:var(--accent)}
 .sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap}
 h2{font-family:var(--serif);font-weight:400;font-size:clamp(38px,6.5vw,68px);line-height:1.15;letter-spacing:.02em}
@@ -67,7 +67,7 @@ nav.main a:hover{color:var(--accent)}
 .hero .sub{font-size:clamp(15px,2.4vw,19px);font-weight:700;color:#fff;max-width:480px;line-height:1.8}
 .hero .sub small{display:block;font-weight:500;font-size:13px;color:rgba(255,255,255,.75);margin-top:6px}
 .hero-btns{display:flex;gap:10px;flex-wrap:wrap}
-.hero-corners{position:absolute;left:0;right:0;bottom:12px;z-index:2;display:flex;justify-content:space-between;padding:0 16px;font-family:var(--mono);font-size:10px;letter-spacing:.2em;color:rgba(255,255,255,.55)}
+.hero-corners{position:absolute;left:0;right:0;bottom:12px;z-index:2;display:flex;justify-content:space-between;padding:0 16px;font-family:var(--mono);font-size:11px;letter-spacing:.2em;color:rgba(255,255,255,.55)}
 /* ticker */
 .ticker{border-bottom:1px solid var(--ink);background:var(--bg);overflow:hidden;padding:9px 0}
 .ticker .track{display:flex;gap:0;width:max-content;animation:tick 72s linear infinite;will-change:transform}
@@ -86,23 +86,23 @@ nav.main a:hover{color:var(--accent)}
 .s6{grid-column:span 6}.s3{grid-column:span 3}.s2{grid-column:span 2}
 .work .cap{display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding:7px 1px 0;font-family:var(--mono)}
 .work .cap b{font-family:var(--sans);font-size:13.5px;font-weight:700;letter-spacing:.01em}
-.work .cap .idx{color:var(--accent);font-size:11px;font-weight:600;margin-right:7px}
-.work .cap .go{font-size:10.5px;color:var(--dim);letter-spacing:.1em;flex:none}
+.work .cap .idx{color:var(--accent-ink);font-size:12px;font-weight:600;margin-right:7px}
+.work .cap .go{font-size:12px;color:var(--dim);letter-spacing:.1em;flex:none}
 .work:hover .cap b{color:var(--accent)}
 .work.tile-more .media{background:var(--ink);color:#fff;display:flex;flex-direction:column;justify-content:space-between;padding:20px;aspect-ratio:auto;height:100%;min-height:180px}
 .work.tile-more .big{font-family:var(--serif);font-size:clamp(22px,3.4vw,34px);line-height:1.45}
-.work.tile-more .go2{font-family:var(--mono);font-size:11px;letter-spacing:.16em;color:rgba(255,255,255,.65)}
+.work.tile-more .go2{font-family:var(--mono);font-size:12px;letter-spacing:.16em;color:rgba(255,255,255,.65)}
 .work.tile-more:hover .media{background:var(--accent)}
 .work .media.a169{aspect-ratio:16/9}
 .work.vid .cap b{font-size:15px}
 .work.vfeat .cap b{font-size:clamp(16px,2vw,20px)}
-.sec-note a{color:var(--accent);font-weight:700;text-decoration:none}
+.sec-note a{color:var(--accent-ink);font-weight:700;text-decoration:none}
 /* bento hub */
 .bento{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:26px}
 .tile{border-radius:3px;overflow:hidden;position:relative;text-decoration:none;display:block;background:#111;color:#fff;min-height:170px}
 .tile img,.tile video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .tile .tcap{position:absolute;left:0;right:0;bottom:0;padding:34px 16px 13px;background:linear-gradient(180deg,transparent,rgba(0,0,0,.72));z-index:2}
-.tile .tcap .tk{font-family:var(--mono);font-size:10px;letter-spacing:.2em;color:rgba(255,255,255,.75);display:block;margin-bottom:3px}
+.tile .tcap .tk{font-family:var(--mono);font-size:11px;letter-spacing:.2em;color:rgba(255,255,255,.75);display:block;margin-bottom:3px}
 .tile .tcap b{font-size:16.5px;line-height:1.45;display:block}
 .tile .tcap small{font-size:12px;color:rgba(255,255,255,.75)}
 .tile.big{grid-column:span 2;grid-row:span 2;min-height:352px}
@@ -124,14 +124,14 @@ button.tile{border:0;cursor:pointer;text-align:left;font-family:var(--sans);widt
 .product .pimg{display:block;border-radius:3px;overflow:hidden;aspect-ratio:1/1;background:#fff;border:1px solid var(--line)}
 .product .pimg img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
 .product:hover .pimg img{transform:scale(1.04)}
-.product .store{font-family:var(--mono);font-size:10px;font-weight:600;letter-spacing:.16em;color:var(--accent);display:block;margin-top:10px}
+.product .store{font-family:var(--mono);font-size:12px;font-weight:600;letter-spacing:.16em;color:var(--accent-ink);display:block;margin-top:10px}
 .product h3{font-size:14.5px;font-weight:700;line-height:1.5;margin-top:2px}
 .product .price{font-family:var(--mono);font-size:14.5px;font-weight:600;margin-top:3px}
-.product .price small{font-family:var(--sans);font-size:11px;color:#2e7d4f;font-weight:700;margin-left:6px}
+.product .price small{font-family:var(--sans);font-size:12px;color:#2e7d4f;font-weight:700;margin-left:6px}
 .product:hover h3{color:var(--accent)}
 .product.tile-more .pimg{background:var(--ink);color:#fff;display:flex;flex-direction:column;justify-content:space-between;padding:18px;border-color:var(--ink)}
 .product.tile-more .big{font-family:var(--serif);font-size:21px;line-height:1.5}
-.product.tile-more .go2{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;color:rgba(255,255,255,.65)}
+.product.tile-more .go2{font-family:var(--mono);font-size:12px;letter-spacing:.14em;color:rgba(255,255,255,.65)}
 .product.tile-more:hover .pimg{background:var(--accent)}
 /* about strip */
 .about-band{border-top:1px solid var(--ink);border-bottom:1px solid var(--line);padding:26px 0}
@@ -147,11 +147,11 @@ button.tile{border:0;cursor:pointer;text-align:left;font-family:var(--sans);widt
 footer{padding:44px 0 30px}
 .foot-word{font-family:var(--serif);font-size:clamp(46px,14.8vw,215px);line-height:1.02;letter-spacing:0;white-space:nowrap;text-align:center;padding:6px 0 26px}
 .foot-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;border-top:1px solid var(--line);padding-top:22px}
-.foot-cols h4{font-family:var(--mono);font-size:10.5px;letter-spacing:.22em;color:var(--accent);margin-bottom:9px;font-weight:600}
+.foot-cols h4{font-family:var(--mono);font-size:12px;letter-spacing:.22em;color:var(--accent-ink);margin-bottom:9px;font-weight:600}
 .foot-cols a{display:block;text-decoration:none;font-size:13.5px;font-weight:700;padding:2.5px 0}
 .foot-cols a:hover{color:var(--accent)}
 .foot-cols p{font-size:12.5px;color:var(--dim);line-height:1.9}
-.copyright{margin-top:30px;font-family:var(--mono);font-size:10.5px;color:var(--dim);letter-spacing:.12em;display:flex;flex-wrap:wrap;gap:6px;justify-content:space-between}
+.copyright{margin-top:30px;font-family:var(--mono);font-size:12px;color:var(--dim);letter-spacing:.12em;display:flex;flex-wrap:wrap;gap:6px;justify-content:space-between}
 /* tab bar */
 .tabbar{display:none}
 @media (max-width:1020px){
@@ -165,11 +165,12 @@ footer{padding:44px 0 30px}
   nav.main{display:none}
   .h-yt{font-size:13px;padding:9px 15px}
   body{padding-bottom:98px}
-  .tabbar{display:flex;position:fixed;left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:110;background:rgba(18,18,18,.93);backdrop-filter:blur(16px);border-radius:999px;padding:6px;box-shadow:0 10px 34px rgba(0,0,0,.30);align-items:center}
-  .tabbar a{flex:1;display:grid;place-items:center;height:52px;border-radius:999px;text-decoration:none;color:#fff;transition:background .2s}
+  .tabbar{display:flex;position:fixed;left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:110;background:linear-gradient(180deg,rgba(255,255,255,.46),rgba(255,255,255,.30));-webkit-backdrop-filter:blur(22px) saturate(180%) brightness(1.05);backdrop-filter:blur(22px) saturate(180%) brightness(1.05);border:1px solid rgba(255,255,255,.55);border-radius:999px;padding:6px;box-shadow:inset 0 1px 0 rgba(255,255,255,.70),inset 0 -1px 1px rgba(255,255,255,.22),0 14px 38px rgba(24,20,12,.28);align-items:center}
+  .tabbar a{flex:1;display:grid;place-items:center;height:52px;border-radius:999px;text-decoration:none;color:#211e19;transition:background .2s}
   .tabbar a svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-  .tabbar a img{width:28px;height:28px;border-radius:50%;object-fit:cover;background:#333}
-  .tabbar a.on{background:rgba(255,255,255,.20)}
+  .tabbar a img{width:28px;height:28px;border-radius:50%;object-fit:cover;background:rgba(0,0,0,.10)}
+  .tabbar a.on{background:rgba(255,255,255,.55);box-shadow:inset 0 1px 0 rgba(255,255,255,.8),0 2px 10px rgba(24,20,12,.12)}
+  @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.tabbar{background:rgba(246,244,239,.94)}}
   .hero-in{padding-bottom:118px}
   .hero-corners{display:none}
 }
@@ -245,23 +246,7 @@ footer{padding:44px 0 30px}
     </div>
     <div class="works-grid">
       <!-- POSTS:START -->
-      <a class="work s6 vfeat vid reveal" href="https://www.youtube.com/watch?v=anQkPWi3LMI" target="_blank" rel="noopener">
-        <span class="media a169"><img src="https://i.ytimg.com/vi/anQkPWi3LMI/maxresdefault.jpg" alt="のシェーダー(カラーマップ)でマンデルブロ集合を描く方法" loading="lazy"></span>
-        <span class="cap"><b><span class="idx">12.01</span>のシェーダー(カラーマップ)でマンデルブロ集合を描く方法</b><span class="go">YOUTUBE &#8599;</span></span>
-      </a>
-      <a class="work s2 vid reveal" href="https://www.youtube.com/watch?v=5SWlbENpKQY" target="_blank" rel="noopener">
-        <span class="media a169"><img src="https://i.ytimg.com/vi/5SWlbENpKQY/maxresdefault.jpg" alt="【オリジナルBGM】Fourier Masquerade｜ダーク・バルカン × エレクトロスウィング (BPM 132)" loading="lazy"></span>
-        <span class="cap"><b><span class="idx">11.30</span>【オリジナルBGM】Fourier Masquerade｜ダーク・バルカン × エレクトロスウィング (BPM 132)</b><span class="go">YOUTUBE &#8599;</span></span>
-      </a>
-      <a class="work s2 vid reveal" href="https://www.youtube.com/watch?v=Sg7UWtyqptA" target="_blank" rel="noopener">
-        <span class="media a169"><img src="https://i.ytimg.com/vi/Sg7UWtyqptA/maxresdefault.jpg" alt="関数アートグッズをクーポンを使って手に入れよう!" loading="lazy"></span>
-        <span class="cap"><b><span class="idx">11.26</span>関数アートグッズをクーポンを使って手に入れよう!</b><span class="go">YOUTUBE &#8599;</span></span>
-      </a>
-      <a class="work s2 vid reveal" href="https://www.youtube.com/watch?v=7flm1G1oN_g" target="_blank" rel="noopener">
-        <span class="media a169"><img src="https://i.ytimg.com/vi/7flm1G1oN_g/maxresdefault.jpg" alt="のグラフ保存を使えばバージョン管理ができる" loading="lazy"></span>
-        <span class="cap"><b><span class="idx">11.25</span>のグラフ保存を使えばバージョン管理ができる</b><span class="go">YOUTUBE &#8599;</span></span>
-      </a>
-      <a class="work s2 vid reveal" href="https://www.youtube.com/watch?v=0-DdSGr6JjE" target="_blank" rel="noopener">
+      <a class="work s6 vfeat vid reveal" href="https://www.youtube.com/watch?v=0-DdSGr6JjE" target="_blank" rel="noopener">
         <span class="media a169"><img src="https://i.ytimg.com/vi/0-DdSGr6JjE/maxresdefault.jpg" alt="ギャラリービューの公開の仕方" loading="lazy"></span>
         <span class="cap"><b><span class="idx">11.22</span>ギャラリービューの公開の仕方</b><span class="go">YOUTUBE &#8599;</span></span>
       </a>
@@ -272,6 +257,22 @@ footer{padding:44px 0 30px}
       <a class="work s2 vid reveal" href="https://www.youtube.com/watch?v=3zmAMdTdZG0" target="_blank" rel="noopener">
         <span class="media a169"><img src="https://i.ytimg.com/vi/3zmAMdTdZG0/maxresdefault.jpg" alt="東大の学園祭の関数アートを見に行こう!" loading="lazy"></span>
         <span class="cap"><b><span class="idx">11.20</span>東大の学園祭の関数アートを見に行こう!</b><span class="go">YOUTUBE &#8599;</span></span>
+      </a>
+      <a class="work s2 vid reveal" href="https://www.youtube.com/watch?v=35gK4m6xvoI" target="_blank" rel="noopener">
+        <span class="media a169"><img src="https://i.ytimg.com/vi/35gK4m6xvoI/maxresdefault.jpg" alt="極座標を拡張。球座標を見てみよう" loading="lazy"></span>
+        <span class="cap"><b><span class="idx">11.18</span>極座標を拡張。球座標を見てみよう</b><span class="go">YOUTUBE &#8599;</span></span>
+      </a>
+      <a class="work s2 vid reveal" href="https://www.youtube.com/watch?v=nCgLdN7b-hE" target="_blank" rel="noopener">
+        <span class="media a169"><img src="https://i.ytimg.com/vi/nCgLdN7b-hE/maxresdefault.jpg" alt="3Dには座標から色を作れる機能がある" loading="lazy"></span>
+        <span class="cap"><b><span class="idx">11.15</span>3Dには座標から色を作れる機能がある</b><span class="go">YOUTUBE &#8599;</span></span>
+      </a>
+      <a class="work s2 vid reveal" href="https://www.youtube.com/watch?v=WB8QEFWSQq4" target="_blank" rel="noopener">
+        <span class="media a169"><img src="https://i.ytimg.com/vi/WB8QEFWSQq4/maxresdefault.jpg" alt="2026年の駒場祭は関数アートがある" loading="lazy"></span>
+        <span class="cap"><b><span class="idx">11.14</span>2026年の駒場祭は関数アートがある</b><span class="go">YOUTUBE &#8599;</span></span>
+      </a>
+      <a class="work s2 vid reveal" href="https://www.youtube.com/watch?v=4mdXtcbMQh4" target="_blank" rel="noopener">
+        <span class="media a169"><img src="https://i.ytimg.com/vi/4mdXtcbMQh4/maxresdefault.jpg" alt="一引数の色関数とは？" loading="lazy"></span>
+        <span class="cap"><b><span class="idx">11.11</span>一引数の色関数とは？</b><span class="go">YOUTUBE &#8599;</span></span>
       </a>
       <!-- POSTS:END -->
     </div>
